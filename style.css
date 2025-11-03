@@ -1,17 +1,17 @@
 ini yang style nya 
 
 body {
-    background-color: rgb(135, 243, 255);
+    background-color: rgb(52, 182, 199);
     margin: 10;
     padding: 10;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 header {
-    background-color:rgb(135, 243, 255);
-    color: rgb(12, 12, 12);
+    background-color:rgb(184, 182, 182);
+    color: rgb(0, 0, 0);
     text-align: center;
     padding: 50px;
-    border-radius: 20px;
+    border-radius: 20px; 
 }
 header .profile-pic {
 border-radius: 60%;
@@ -19,7 +19,7 @@ width: 150px;
 height: 150px;
 }
 main {
-    padding: 15px;
+    padding: 10px;
 }
 section {
     margin-bottom: 10px;
@@ -27,39 +27,39 @@ section {
 }
 #about {
     padding:20px;
-    background-color: rgb(185, 241, 255);
+    background-color: rgb(184, 182, 182);
     margin-bottom: 2px;
-    border-radius: 10px;
+    border-radius: 20px;
 }
 #Alamat {
     padding:20px;
-    background-color: rgb(185, 241, 255);
-    margin-bottom: px;
-    border-radius: 10px;
+    background-color: rgb(184, 182, 182);
+    margin-bottom: 2px;
+    border-radius: 20px;
 }
 #skills {
     padding:20px;
-    background-color: rgb(185, 241, 255);
+    background-color: rgb(184, 182, 182);
     margin-bottom: 2px;
-    border-radius: 10px;
+    border-radius: 20px;
 }
 #hoby {
     padding:20px;
-    background-color: rgb(185, 241, 255);
+    background-color: rgb(184, 182, 182);
     margin-bottom: 2px;
-    border-radius: 10px;
+    border-radius: 20px;
 }
 #projects {
     padding:20px;
-    background-color: rgb(185, 241, 255);
+    background-color:rgb(184, 182, 182);
     margin-bottom: 2px;
-    border-radius: 10px;
+    border-radius: 20px;
 }
 #Contact {
     padding:20px;
-    background-color: rgb(185, 241, 255);
+    background-color: rgb(184, 182, 182);
     margin-bottom: 2px;
-    border-radius: 10px;
+    border-radius: 20px;
 }
 footer {
 
